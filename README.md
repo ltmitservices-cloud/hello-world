@@ -8,8 +8,8 @@ A simple Python greeter script.
 python hello.py
 ```
 
-## Feautres
+## Features
 
 - Greets the user by name
-- Supports a custom greeting messge
+- Supports a custom greeting message
 - Exits cleanly with a zero status code
